@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sophomore Year</title>
+    <link rel="stylesheet" href="style.css" />
+   
+    <link rel="stylesheet" href="mem.css" />
+    <link rel="stylesheet" href="bootstrap-5.0.2-dist\bootstrap-5.0.2-dist\css\bootstrap.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+    <div id="header"></div>
+    <div id="navbar-container" class="sticky-top"></div>
+    <div class="container shadow p-0" style="background-color: rgb(0, 15, 92);">
+        <section class="FMember" style="background:linear-gradient(to bottom, #5ec4ee 0%,
+  #4baee0 35%,
+  #3873cc 55%,
+  #1240a2 75%,
+  #071c60 100%) ;">
+            <h1 class="FMember">Sophomore Year</h1>
+            <p>Laying a Strong Foundation in Sophomore Year, where Curiosity Meets Clarity</p>
+        </section>
+
+        <div id="members-container"></div>
+    </div>
+        <div id="footer"></div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="script.js"></script>
+        <script src="navbar.js"></script>
+        <script src="footer.js"></script>
+        <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+        <script>
+        </script>
+        <script src="https://kit.fontawesome.com/your-code.js" crossorigin="anonymous"></script>
+        <script>
+            // Array of member objects
+            const members = [
+                {
+                    name: "Aryan Yadav",
+                    role: "CLUB REPRESENTATIVE",
+                    department: "Mechanical Engineering",
+                    image: "aryan.jpeg",
+                    email: "ashwaniyadav04091@gmail.com",
+                    facebook: "#",
+                    instagram: "https://www.instagram.com/?utm_source=pwa_homescreen&__pwa=1",
+                    linkedin: "#",
+                    github: "#"
+                },
+                {
+                    name: "Amrita Singh",
+                    role: "CLUB REPRESENTATIVE",
+                    department: "Computer Science and Engineering",
+                    image: "amrita.jpeg",
+                    email: "amrita0709@gmail.com",
+                    facebook: "#",
+                    instagram: "https://www.instagram.com/amrita_.0708?igsh=MWk3ZjUzdmp3aXg2ZA==&igsi=MWk3ZjUzdmp3aXg2ZA==",
+                    linkedin: "https://www.linkedin.com/in/amrita-singh-495b91377",
+                    github: "https://github.com/Amrita07-09"
+                },
+                {
+                    name: "Akanksha Singh ",
+                    role: "TECHNICAL ASSISTANT",
+                    department: "Computer Science and Engineering ",
+                    image: "Akanksha.jpeg",
+                    email: "ps0078340@gmail.com",
+                    facebook: "https://www.facebook.com/profile.php?id=61579004952355",
+                    instagram: "https://www.instagram.com/akankshark9?igsh=MTRnMjI4OGE5dGplOQ==&igsi=MTRnMjI4OGE5dGplOQ==",
+                    linkedin: "https://www.linkedin.com/in/akanksha-s-209380306?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+                    github: "https://github.com/ARKCodes25"
+                }, {
+                    name: "Krishnanand Prajapati",
+                    role: "TECHNICAL ASSISTANT",
+                    department: "Mechanical Engineering",
+                    image: "krishna.jpeg",
+                    email: "prajapatikrishnanand26@gmail.com",
+                    facebook: "#",
+                    instagram: "https://www.instagram.com/_krishna_prajapati_05_?igsh=MTl2NXprc2UyNzBwMA==&igsi=MTl2NXprc2UyNzBwMA==",
+                    linkedin: "https://www.linkedin.com/in/krishnanand-prajapati-238287388?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+                    github: "#"
+                }, {
+                    name: "Ratna Mishra ",
+                    role: "TECHNICAL ASSISTANT",
+                    department: "Electrical Engineering",
+                    image: "ratna.jpeg",
+                    email: "ratna20057092@gmail.com",
+                    facebook: "#",
+                    instagram: "https://www.instagram.com/ri.ya_1505?igsh=ZHZsdXRxNGVqNnd1",
+                    linkedin: "https://www.linkedin.com/in/ratna-mishra-3b4a07368?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+                    github: "#"
+                }, {
+                    name: "Shreya ",
+                    role: "TECHNICAL ASSISTANT",
+                    department: "Computer Science and Engineering",
+                    image: "#",
+                    email: "shuklaaparna.in@gmail.com",
+                    facebook: "https://www.facebook.com/share/15KrjHAqSD/",
+                    instagram: "https://www.instagram.com/shuklaaparna_11?igsh=MWNtemhtbjlqZDl2",
+                    linkedin: "https://www.linkedin.com/in/aparna-shukla-2b5165327",
+                    github: "https://github.com/aparna2561"
+                }, {
+                    name: "Shashank Prajapati",
+                    role: "SOCIAL MEDIA HANDLER",
+                    department: "Electrical Engineering",
+                    image: "shashank.jpeg",
+                    email: "shashankpra945@gmail.com",
+                    facebook: "#",
+                    instagram: "https://www.instagram.com/shashankprajapati_912?igsh=NDRvbmgzZDJncDlo&igsi=NDRvbmgzZDJncDlo",
+                    linkedin: "https://www.linkedin.com/in/shashank-prajapati-7388683a6?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+                    github: "https://github.com/shashankpra945-collab"
+                }, {
+                    name: "Shivakant Pandey",
+                    role: "Social Media Handler ",
+                    department: " Electronics and Communication Engineering (IOT)",
+                    image: "shiv.jpeg",
+                    email: "shivakantpandey2006@gmail.com",
+                    facebook: "#",
+                    instagram: "https://www.instagram.com/onnshnshivakant?igsh=MTZ6OHNsMjRianBpYg==",
+                    linkedin: "https://www.linkedin.com/in/shivakant-pandey-13bb9a379",
+                    github: "#"
+                }, {
+                    name: "Aparna Tripathi",
+                    role: "Social Media Handler",
+                    department: "Chemical Engineering",
+                    image: "aparna.jpeg",
+                    email: "mat.tiwirl@gmail.com",
+                    facebook: "#",
+                    instagram: "#",
+                    linkedin: "https://www.linkedin.com/in/aparna-tripathi-662246380?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+                    github: "#"
+                }, {
+                    name: "Prince Yadav",
+                    role: "Photography Head",
+                    department: "Mechanical Engineering",
+                    image: "prince.jpeg",
+                    email: "princeyadav00075@gmail.com",
+                    facebook: "#",
+                    instagram: "https://www.instagram.com/py75_5?igsh=MXI0aHNyZmNoOGZwMw==",
+                    linkedin: "https://www.linkedin.com/in/princeyadav075?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+                    github: "#"
+                }, {
+                    name: "Yash Rai",
+                    role: "Photography Head",
+                    department: "Computer Science and Engineering",
+                    image: "yash.jpeg",
+                    email: "techie.yashrai@gmail.com",
+                    facebook: "https://www.facebook.com/profile.php?id=100024887648269",
+                    instagram: "https://www.instagram.com/bhumihar_.yash_/",
+                    linkedin: "https://www.linkedin.com/in/techieyash?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+                    github: "https://github.com/yashrai69"
+                }, {
+                    name: "Jaya Srivastava",
+                    role: "#",
+                    department: " Mechanical Engineering ",
+                    image: "jaya.jpeg",
+                    email: "jayasri3133e@gmail.com",
+                    facebook: "#",
+                    instagram: "https://www.instagram.com/jaya_srivastava21?igsh=dHJ2b3Y1dW5jMHFx",
+                    linkedin: "https://www.linkedin.com/in/jaya-srivastava-4870963a0?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+                    github: "#"
+                }, {
+                    name: "Kajal Yadav",
+                    role: "#",
+                    department:"Information Technology  ",
+                    image: "Assets/Ashwani Pandey.jpg",
+                    email: "kajal200614@gmail.com",
+                    facebook: "#",
+                    instagram: "#",
+                    linkedin: "https://www.linkedin.com/in/kajal-yadav-645325379?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+                    github: "#"
+                }, {
+                    name: "Deepu Majhwar",
+                    role: "#",
+                    department: "Information Technology",
+                    image: "dipu.jpeg",
+                    email: "majhwardeepu@gmail.com",
+                    facebook: "#",
+                    instagram: "https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=mwyzvl9",
+                    linkedin: "https://www.linkedin.com/in/deepu-majhwar-511546389?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+                    github: "#"
+                }, {
+                    name: "Vansh Singh",
+                    role: "#",
+                    department: "Mechanical Engineering",
+                    image: "vansh.jpeg",
+                    email: "vs7046702@gmail.com",
+                    facebook: "#",
+                    instagram: "https://www.instagram.com/vansh_8616?utm_source=qr&igsh=OXFpaTltZ3NxYmhk",
+                    linkedin: "#",
+                    github: "#"
+                }, {
+                    name: "Neha Gond",
+                    role: "#",
+                    department: " Electronics and Communication Engineering",
+                    image: "neha.jpeg",
+                    email: "nehagond7525@gmail.com",
+                    facebook: "#",
+                    instagram: "https://www.instagram.com/neha_7_9_9?igsh=OHo1ZjFjbzE5YTA1&igsi=OHo1ZjFjbzE5YTA1&utm_source=ig_contact_invite",
+                    linkedin: "https://www.linkedin.com/in/neha-gond-a58773380?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+                    github: "#"
+                }, {
+                    name: "Prashant Soni",
+                    role: "#",
+                    department: "Computer Science and Engineering",
+                    image: "Assets/Shoiab.png",
+                    email: "26prashant09as@gmail.com",
+                    facebook: "#",
+                    instagram: "https://www.instagram.com/2006prashantsoni?igsh=bzJzZW15Yjk1Z3M2&igsi=bzJzZW15Yjk1Z3M2",
+                    linkedin: "https://www.linkedin.com/in/prashant-soni-581916415?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+                    github: "#"
+                }, {
+                    name: "Priyanka Yadav ",
+                    role: "#",
+                    department: "Electrical Engineering",
+                    image: "priyanka.jpeg",
+                    email: "priyanku9076@gmail.com",
+                    facebook: "#",
+                    instagram: "https://www.instagram.com/priyanka_y_dav?igsh=ZHhiYW91a2pqdTV1",
+                    linkedin: "https://www.linkedin.com/in/priyanka-yadav-015885355",
+                    github: "#"
+                }, {
+                    name: "Priyanshu Chaurasiya",
+                    role: "#",
+                    department: "Computer Science and Engineering",
+                    image: "priyanshu.jpeg",
+                    email: "priyanshuchaurasiya241@gmail.com",
+                    facebook: "#",
+                    instagram: "https://www.instagram.com/priyanshuchaurasiya241?igsh=cHJia20yZm9kYTRs",
+                    linkedin: "https://www.linkedin.com/in/priyanshuchaurasiya241/",
+                    github: "https://github.com/priyanshuchaurasiya241"
+                }, {
+                    name: "Gyanenendra Singh",
+                    role: "#",
+                    department: "Mechanical Engineering ",
+                    image: "Assets/tanmay agrawal.jpg",
+                    email: "gyanendrasingh8004@gmail.com",
+                    facebook: "#",
+                    instagram: "https://www.instagram.com/gyanendra_singh_53?igsh=dmpkM2JxdjBxbmVt&igsi=dmpkM2JxdjBxbmVt",
+                    linkedin: "#",
+                    github: "#"
+                },
+                {
+                    name: "Satyam Kumar",
+                    role: "#",
+                    department: "Computer Science and Engineering",
+                    image: "satyam.jpeg",
+                    email: "04satyamkumar01@gmail.com",
+                    facebook: "#",
+                    instagram: "https://www.instagram.com/satyam__0099__?igsh=MTR3cWd2cDQzbGR2eQ==&igsi=MTR3cWd2cDQzbGR2eQ==",
+                    linkedin: "http://www.linkedin.com/in/satyamkumar0401/",
+                    github: "https://github.com/satyamkumar0401"
+                },
+                {
+                    name: "Mitali Raj",
+                    role: "#",
+                    department: " Information Technology",
+                    image: "mitali.jpeg",
+                    email: "rmitali953@gmail.com",
+                    facebook: "#",
+                    instagram: "https://www.instagram.com/__19mitali?utm_source=qr&igsh=MWxsODFrbmp4cHBpZw==&igsi=MWxsODFrbmp4cHBpZw==",
+                    linkedin: "https://www.linkedin.com/in/mitali-raj-898022378",
+                    github: "#"
+                }
+               
+            ];
+
+            // Function to generate HTML for each member
+            function generateMembers() {
+                const container = document.getElementById("members-container");
+
+                members.forEach((member, index) => {
+                    const memberDiv = document.createElement("div");
+                    memberDiv.className = "member" + (index % 2 === 1 ? " reverse" : "");
+
+                    memberDiv.innerHTML = `
+            <img src="${member.image}" alt="${member.name}" />
+            <div class="${index % 2 === 1 ? "info2" : "info1"} ">
+                <h2>${member.name}</h2>
+                
+                ${member.role && member.role !== "#" ? `<p class="a">${member.role}</p>` : ""}
+
+                <p class="b">${member.department}</p>
+                <section>
+                    ${member.facebook ? `<a class="btn btn-outline-dark btn-floating m-2" href="${member.facebook}" role="button"><i class="fab fa-facebook-f"></i></a>` : ""}
+                    <a class="btn btn-outline-dark btn-floating m-2" href="mailto:${member.email}" role="button">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    ${member.instagram ? `<a class="btn btn-outline-dark btn-floating m-2" href="${member.instagram}" role="button"><i class="fab fa-instagram"></i></a>` : ""}
+                    ${member.linkedin ? `<a class="btn btn-outline-dark btn-floating m-2" href="${member.linkedin}" role="button"><i class="fab fa-linkedin-in"></i></a>` : ""}
+                    ${member.github ? `<a class="btn btn-outline-dark btn-floating m-2" href="${member.github}" role="button"><i class="fab fa-github"></i></a>` : ""}
+                </section>
+            </div>
+        `;
+
+                    container.appendChild(memberDiv);
+                });
+            }
+
+            // Call the function to generate members on page load
+            document.addEventListener("DOMContentLoaded", generateMembers);
+        </script>
+
+</body>
+
+</html>

@@ -1,0 +1,176 @@
+
+.FMember {
+  text-align: center;
+  background-size: cover;
+  color: #002346;
+  padding-bottom: 20px;
+  padding-top: 20px;
+  /* font-size: 60px */
+}
+
+
+
+    
+  
+
+.member{
+  opacity: 0;
+    transform: translateY(80px) scale(0.95);
+    animation: cardReveal linear both;
+    animation-timeline: view();
+    animation-range: entry 10% cover 35%;
+}
+
+@keyframes cardReveal {
+    0% {
+        opacity: 0;
+        transform: translateY(80px) scale(0.95);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+
+.FMember h1 {
+  font-size: 60px;
+}
+
+.FMember p {
+  font-size: 25px;
+}
+/* Container for members */
+#members-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 90%;
+  max-width: 700px;
+  margin: auto;
+  padding: 15px 0;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Member card styling */
+.member {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(42, 41, 41, 0.1);
+  
+
+  
+  
+}
+
+
+
+/* Reverse layout for alternating members */
+.member.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Image styling */
+.member img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 3px solid #00215f;
+  
+}
+
+/* Info section */
+.info1 {
+  flex: 1;
+  margin-left: 50px;
+  text-align: center;
+  padding: 20px;
+  max-width: 400px;
+}
+.info2 {
+  flex: 1;
+  /* margin-left: 50px; */
+  margin-right: 50px;
+  text-align: center;
+  padding: 20px;
+  max-width: 400px;
+}
+
+.info1 h2,
+.info2 h2 {
+  font-size: 1.8rem;
+  color: #0f0f0f;
+}
+
+.info1 p.a,
+.info2 p.a {
+  font-weight: bold;
+  color: #272727;
+  margin-top: 8px;
+  font-size: 20px;
+}
+
+.info1 p.b,
+.info2 p.b {
+  /* font-style: italic; */
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+/* Social buttons */
+section a {
+  font-size: 1.2rem;
+  padding: 10px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+section a:hover {
+  background-color: #007bff;
+  color: rgb(1, 1, 1);
+  transform: scale(1.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .member,
+  .member.reverse {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+  .info1 {
+    margin-left: 0px;
+    padding-top: 0px;
+    
+  }
+  .info2 {
+    margin-right: 0px;
+    padding-top: 0px;
+  }
+
+  .member img {
+    height: auto;
+  }
+
+  section a {
+    margin: 5px;
+  }
+  .FMember h1 {
+    font-size: 30px;
+    text-align: center;
+  }
+  .FMember p {
+    font-size: 14px;
+    text-align: center;
+    /* padding: 0 0px; */
+  }
+}
